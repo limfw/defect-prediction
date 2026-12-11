@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.env
+.env.*
+*.duckdb*
+*.pbix
+data/
+*.csv
+*.parquet
+*.pkl
+*.joblib
